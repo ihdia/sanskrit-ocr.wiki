@@ -12,7 +12,7 @@ Welcome to the sanskrit-ocr wiki!
 
 * [Plots](https://github.com/ihdia/sanskrit-ocr/wiki/5.-Obtaining-Plots)
 
-* [Predictions on Image samples](https://github.com/ihdia/sanskrit-ocr/wiki/6.-Predictions-on-Image-Samples)
+* [Predictions using our Trained  models](https://github.com/ihdia/sanskrit-ocr/wiki/6.-Predictions-using-our-Trained-models)
 
 * [PreTrained Models](https://github.com/ihdia/sanskrit-ocr/wiki/7.-PreTrained-Models)
 
